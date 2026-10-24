@@ -84,10 +84,10 @@ bindOptional f (Full x) = f x
 
 -- | Replaces the Full and Empty constructors in an optional.
 --
--- >>> optional (+1) 0 (Full 8) -- ill defined: does (+1) always has to be a function?
+-- >>> optional (+1) 0 (Full 8) -- ill defined: does (+1) always has to be a function? -> yes
 -- 9
 --
--- >>> optional (+1) 0 Empty -- ill defined: does 0 always has to be of type b?
+-- >>> optional (+1) 0 Empty -- ill defined: does 0 always has to be of type b? -> has to match return type of 'f'!
 -- 0
 optional ::
   (a -> b) ->
